@@ -363,8 +363,12 @@
         </div>
       </div>
       <div bind="fed2af2c-2851-b134-9b59-4a55b7f971c1" class="form-block w-form">
-        <form id="wf-form-Lead-Gen-Studio" name="wf-form-Lead-Gen-Studio" data-name="Lead Gen Studio" method="get" class="form" data-wf-page-id="657fa3afea27373d152300e4" data-wf-element-id="fed2af2c-2851-b134-9b59-4a55b7f971c2">
-          <div data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971c3" class="name-and-email"><label for="Name-3" class="form-label">Name</label><input class="text-field w-input" maxlength="256" name="Name" data-name="Name" placeholder="Name" data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971c6" type="text" id="Name-3" required=""><label for="Email-5" class="form-label">Email Address</label><input class="text-field w-input" maxlength="256" name="Email" data-name="Email" placeholder="Email" data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971c9" type="email" id="Email-5" required=""></div><label for="Message" class="form-label">Message</label><textarea class="text-field w-input" maxlength="5000" name="Message" data-name="Message" placeholder="Message" data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971cc" id="Message"></textarea><input type="submit" data-wait="Please wait..." data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971cd" class="submit-button submit-button-2 w-button" value="Send">
+        <form id="wf-form-Lead-Gen-Studio" name="wf-form-Lead-Gen-Studio" data-name="Lead Gen Studio" method="post" action="https://api.web3forms.com/submit" data-w3forms class="form" data-wf-page-id="657fa3afea27373d152300e4" data-wf-element-id="fed2af2c-2851-b134-9b59-4a55b7f971c2">
+          <input type="hidden" name="access_key" value="85c43654-ae5d-4975-b1a3-4e1a2dfdf4cd">
+          <input type="hidden" name="subject" value="New lead — Prizma Studio (Home page)">
+          <input type="hidden" name="from_name" value="Prizma Studio Website">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+          <div data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971c3" class="name-and-email"><label for="Name-3" class="form-label">Name</label><input class="text-field w-input" maxlength="256" name="Name" data-name="Name" placeholder="Name" data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971c6" type="text" id="Name-3" required=""><label for="Email-5" class="form-label">Email Address</label><input class="text-field w-input" maxlength="256" name="email" data-name="Email" placeholder="Email" data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971c9" type="email" id="Email-5" required=""></div><label for="Message" class="form-label">Message</label><textarea class="text-field w-input" maxlength="5000" name="Message" data-name="Message" placeholder="Message" data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971cc" id="Message"></textarea><input type="submit" data-wait="Please wait..." data-w-id="fed2af2c-2851-b134-9b59-4a55b7f971cd" class="submit-button submit-button-2 w-button" value="Send">
         </form>
         <div class="success-message w-form-done">
           <div>Thank you! Your message has been sent!</div>
@@ -413,5 +417,6 @@ new CircleType(document.getElementById('Check-the-project-text'));
   <script defer="" src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-scrolldisable@1/scrolldisable.js"></script>
   <!--  [Attributes by Finsweet] Auto Video  -->
   <script defer="" src="https://cdn.jsdelivr.net/npm/@finsweet/attributes-autovideo@1/autovideo.js"></script>
+  <script src="js/forms.js"></script>
 </body>
 </html>
